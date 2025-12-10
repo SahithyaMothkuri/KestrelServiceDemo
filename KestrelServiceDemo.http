@@ -1,0 +1,6 @@
+@KestrelServiceDemo_HostAddress = http://localhost:5043
+
+GET {{KestrelServiceDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
